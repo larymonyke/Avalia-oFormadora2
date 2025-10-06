@@ -14,4 +14,8 @@ export const routes: Routes = [
     path: 'sobre',
     loadComponent: () => import('./sobre/sobre.page').then( m => m.SobrePage)
   },
+  {
+    path: 'api',
+    loadComponent: () => import('./api/api.page').then( m => m.ApiPage)
+  },
 ];
