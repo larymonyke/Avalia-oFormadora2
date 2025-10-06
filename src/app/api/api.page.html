@@ -1,6 +1,9 @@
 <ion-header>
   <ion-toolbar>
     <ion-title>Buscar CEP</ion-title>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
   </ion-toolbar>
 </ion-header>
 
@@ -24,5 +27,5 @@
       <p><strong>Estado:</strong> {{ resultado.uf }}</p>
     </ion-card-content>
   </ion-card>
-
+  
 </ion-content>
